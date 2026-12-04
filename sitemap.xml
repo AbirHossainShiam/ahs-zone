@@ -1,15 +1,2 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ahs-zone.com/</loc>
-    <lastmod>2026-08-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ahs-zone.com/unibridge.html</loc>
-    <lastmod>2026-08-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-</urlset>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ahs-zone.com/</loc></url><url><loc>https://ahs-zone.com/technologies/about.html</loc></url><url><loc>https://ahs-zone.com/technologies/automation.html</loc></url><url><loc>https://ahs-zone.com/technologies/commerce.html</loc></url><url><loc>https://ahs-zone.com/technologies/contact.html</loc></url><url><loc>https://ahs-zone.com/technologies/edsupport.html</loc></url><url><loc>https://ahs-zone.com/technologies/</loc></url><url><loc>https://ahs-zone.com/technologies/industries.html</loc></url><url><loc>https://ahs-zone.com/technologies/insights.html</loc></url><url><loc>https://ahs-zone.com/technologies/lab.html</loc></url><url><loc>https://ahs-zone.com/technologies/library.html</loc></url><url><loc>https://ahs-zone.com/technologies/roadmap.html</loc></url><url><loc>https://ahs-zone.com/technologies/sedapmakan.html</loc></url><url><loc>https://ahs-zone.com/technologies/services.html</loc></url><url><loc>https://ahs-zone.com/technologies/smartstudy.html</loc></url><url><loc>https://ahs-zone.com/technologies/software.html</loc></url><url><loc>https://ahs-zone.com/technologies/solutions.html</loc></url><url><loc>https://ahs-zone.com/technologies/studio.html</loc></url><url><loc>https://ahs-zone.com/technologies/support.html</loc></url><url><loc>https://ahs-zone.com/technologies/university.html</loc></url><url><loc>https://ahs-zone.com/technologies/web.html</loc></url><url><loc>https://ahs-zone.com/technologies/work.html</loc></url><url><loc>https://ahs-zone.com/unibridge.html</loc></url></urlset>
