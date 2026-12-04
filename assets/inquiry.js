@@ -38,7 +38,7 @@
     try {
       const response = await fetch(endpoint, {
         method: 'POST', body: payload, headers: { Accept: 'application/json' },
-        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal
+        credentials: 'omit', referrerPolicy: 'strict-origin-when-cross-origin', signal: controller.signal
       });
       if (!response.ok) {
         status.textContent = response.status === 429
