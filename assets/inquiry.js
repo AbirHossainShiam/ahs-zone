@@ -1,7 +1,8 @@
 /* Set this to the public endpoint from the form's Integration tab before release. */
 (() => {
   'use strict';
-  const endpoint = 'https://formspree.io/f/mvkardgv';
+  const groupEndpoint = 'https://formspree.io/f/mvkardgv';
+  const uniBridgeEndpoint = 'https://formspree.io/f/xpprakre';
   const states = new WeakMap();
 
   async function submit(event) {
@@ -18,6 +19,9 @@
       }
     }
     if (!form.reportValidity()) return;
+    const endpoint = form.elements.namedItem('source').value === 'UniBridge Education'
+      ? uniBridgeEndpoint
+      : groupEndpoint;
     if (!/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint)) {
       status.textContent = 'Online submissions are unavailable. Please use the contact email.';
       return;
