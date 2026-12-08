@@ -3,7 +3,7 @@
   const script = document.currentScript;
   if (!script || document.querySelector('ahs-site-chat')) return;
   const tech = 'https://tech.ahs-zone.com/';
-  const uni = 'https://ahs-zone.com/unibridge.html';
+  const uni = 'https://unibridge.ahs-zone.com/';
   const zone = 'https://ahs-zone.com/';
   const profiles = {
     group: ['AHS Zone', 'Choose a company, explore the group, or get in touch.', ['Our companies', 'Study abroad', 'Contact the group'], zone + '#contact'],
