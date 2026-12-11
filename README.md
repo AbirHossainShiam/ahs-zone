@@ -5,12 +5,16 @@ This repository contains the browser-ready files for AHS Zone, UniBridge Educati
 | To edit | Files |
 |---|---|
 | AHS Zone and UniBridge page titles, descriptions, and script loading | `index.html` and `unibridge.html` |
-| AHS Zone and UniBridge layout and styling | `assets/app.css` |
-| AHS Zone and UniBridge page content and interactions | `assets/app.js` is the compiled React bundle. For component changes, edit the original React project and rebuild the bundle. The component source is outside this checkout. |
+| AHS Zone and UniBridge layout and styling | `src/style.css` |
+| AHS Zone and UniBridge page content and interactions | `src/app.jsx` |
 | AHS Technologies page content | The individual HTML pages in `technologies/` |
 | AHS Technologies styling and interactions | `technologies/site.css`, `technologies/site.js`, and `technologies/refine.js` |
 | Form validation, submission, and Formspree routing | `assets/inquiry.js` routes UniBridge consultations separately from AHS Zone and AHS Technologies inquiries. |
 | Website chat | `assets/chat.js` and `assets/chat.css` |
+
+## Build the React pages
+
+From the repository root, run `npm ci` and `npm run build`. This regenerates `assets/app.js` and `assets/app.css`. Both outputs were verified byte for byte against published commit `c76c0ee` when this backup was created.
 
 ## Local preview
 
