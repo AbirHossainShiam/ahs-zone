@@ -1,0 +1,1 @@
+{"name":"ahs-zone","version":"1.0.0","private":true,"scripts":{"build":"node build.mjs"},"dependencies":{"@fontsource/dm-sans":"^5.3.0","@fontsource/instrument-serif":"^5.3.0","esbuild":"0.25.5","react":"18.3.1","react-dom":"18.3.1"}}
